@@ -1,0 +1,23 @@
+# Business Management Reference Library
+
+> 351 business and management works in 14 research areas, with APA 7 references, BibTeX and DOIs. Compiled by Sudhir Rana. It is a starting point, not the whole field: read a paper at its DOI before citing it.
+
+## Data
+- [Catalogue (CSV)](https://github.com/ranasudhir21/business-management-reference-library/raw/main/library/catalogue.csv)
+- [BibTeX](https://github.com/ranasudhir21/business-management-reference-library/raw/main/library/business-management-master.bib)
+
+## Research areas
+- [Research Methods, Literature Review and Scholarly Publishing](https://ranasudhir21.github.io/business-management-reference-library/clusters/c01-research-methods-literature-review-and-scholarly-publishing.html): 26 works
+- [Artificial Intelligence, Analytics and Digital Transformation](https://ranasudhir21.github.io/business-management-reference-library/clusters/c02-artificial-intelligence-analytics-and-digital-transformation.html): 33 works
+- [Technology Adoption, FinTech and Blockchain](https://ranasudhir21.github.io/business-management-reference-library/clusters/c03-technology-adoption-fintech-and-blockchain.html): 22 works
+- [Consumer Behaviour and Decision Making](https://ranasudhir21.github.io/business-management-reference-library/clusters/c04-consumer-behaviour-and-decision-making.html): 23 works
+- [Digital Marketing, Social Media and Phygital Marketing](https://ranasudhir21.github.io/business-management-reference-library/clusters/c05-digital-marketing-social-media-and-phygital-marketing.html): 27 works
+- [Marketing Strategy, Services and Customer Relationships](https://ranasudhir21.github.io/business-management-reference-library/clusters/c06-marketing-strategy-services-and-customer-relationships.html): 12 works
+- [International Business, International Marketing and Emerging Markets](https://ranasudhir21.github.io/business-management-reference-library/clusters/c07-international-business-international-marketing-and-emerging-markets.html): 27 works
+- [Strategy, Firm Performance and Organizational Capabilities](https://ranasudhir21.github.io/business-management-reference-library/clusters/c08-strategy-firm-performance-and-organizational-capabilities.html): 23 works
+- [Entrepreneurship and Innovation](https://ranasudhir21.github.io/business-management-reference-library/clusters/c09-entrepreneurship-and-innovation.html): 19 works
+- [Sustainability, CSR, ESG and Corporate Governance](https://ranasudhir21.github.io/business-management-reference-library/clusters/c10-sustainability-csr-esg-and-corporate-governance.html): 26 works
+- [Organizational Behaviour, HRM and Leadership](https://ranasudhir21.github.io/business-management-reference-library/clusters/c11-organizational-behaviour-hrm-and-leadership.html): 43 works
+- [Finance, Banking and Economics](https://ranasudhir21.github.io/business-management-reference-library/clusters/c12-finance-banking-and-economics.html): 37 works
+- [Tourism, Hospitality and Healthcare Management](https://ranasudhir21.github.io/business-management-reference-library/clusters/c13-tourism-hospitality-and-healthcare-management.html): 19 works
+- [Operations, Supply Chain and Quality Management](https://ranasudhir21.github.io/business-management-reference-library/clusters/c14-operations-supply-chain-and-quality-management.html): 14 works
